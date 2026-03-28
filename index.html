@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Pokedex Simples</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<main class="pokedex-shell">
+			<section class="pokedex-machine" aria-label="Pokedex inspirada nas primeiras temporadas">
+				<header class="pokedex-top">
+					<div class="lights" aria-hidden="true">
+						<span class="light light-blue"></span>
+						<span class="light light-red"></span>
+						<span class="light light-yellow"></span>
+					</div>
+					<div class="brand-block">
+						<span class="brand-label">Pokédex</span>
+						<span class="brand-subtitle">Kanto Collection</span>
+					</div>
+				</header>
+
+				<div class="pokedex-lid" aria-hidden="true">
+					<span class="hinge"></span>
+				</div>
+
+				<section class="screen-panel">
+					<div class="screen-frame">
+						<div class="screen-glow">
+							<header class="hero">
+								<p class="hero-kicker">Base de dados da primeira geração</p>
+								<h1>Pokémons da PokeAPI</h1>
+								<p>Busque por nome ou ID e consulte imagens, tipos, altura e peso.</p>
+							</header>
+
+							<section class="controls" aria-label="Busca de pokemons">
+								<label for="searchInput">Nome ou ID</label>
+								<div class="control-row">
+									<input
+										id="searchInput"
+										type="text"
+										placeholder="Ex.: pikachu ou 25"
+										autocomplete="off"
+									/>
+									<button id="searchButton" type="button">Buscar</button>
+									<button id="loadMoreButton" type="button">Mais</button>
+								</div>
+							</section>
+
+							<p id="statusMessage" class="status" role="status" aria-live="polite"></p>
+
+							<section id="pokemonGrid" class="grid" aria-label="Lista de pokemons"></section>
+						</div>
+					</div>
+
+					<aside class="pokedex-sidebar" aria-hidden="true">
+						<div class="sidebar-display"></div>
+						<div class="sidebar-buttons">
+							<span></span>
+							<span></span>
+							<span></span>
+							<span></span>
+						</div>
+					</aside>
+				</section>
+			</section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
